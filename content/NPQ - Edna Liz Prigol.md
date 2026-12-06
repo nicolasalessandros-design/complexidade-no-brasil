@@ -1,0 +1,56 @@
+---
+publish: true
+created: 2026-12-06T13:04:47.584Z
+modified: 2026-12-06T13:04:29.166Z
+tags:
+  - cartografia-complexa
+  - npq
+  - lider-ngp
+  - ponte-intergrupos
+---
+
+
+## Identificação e Vínculos
+- **Instituição atual:** [[NI - Universidade Alto Vale do Rio do Peixe (UNIARP)]] (FUNIARP, Campus Caçador/SC) — Professora permanente do **Programa de Pós-Graduação em Educação Básica ([[NI - PPGEB - UNIARP]])** (Mestrado e Doutorado Profissional, desde 04/2023; linha *Cultura, Ensino, Saúde e Formação Docente*)
+- **Vínculos universitários paralelos e trajetória anterior:** [[NI - Pontifícia Universidade Católica do Paraná (PUC-PR)]] (Professora Visitante na pós-graduação desde 2013); 25 anos como gestora e assessora pedagógica da Educação Básica em Curitiba (Diretora Pedagógica e Administrativa da *Escola Criativa* de 1988 a 1998 e do *Centro de Educação Infantil Ponto a Ponto* de 2005 a 2012); docente no Ensino Superior desde 2001 na UNIANDRADE (2001–2006), FACEL (2004–2014), Faculdade Inspirar (2008–2011), UNINTER (docente 2012–2015 e Coordenadora de Gestão de Pessoas 2015–2017) e Universidade Positivo (2016–2022)
+- **Grupos de pesquisa:**
+  - [[NGP - Grupo de Pesquisa em Complexidade, Ecoformação e Transdisciplinaridade (GCET)]] na [[NI - Universidade Alto Vale do Rio do Peixe (UNIARP)]] (Papel: **vice-coordenadora / co-líder** ao lado de [[NPQ - Marlene Zwierewicz]])
+  - [[NGP - Grupo de Estudos e Pesquisa Pedagogia, Complexidade e Educação (GEPEPECOE)]] na [[NI - Universidade Federal do Paraná (UFPR)]] (Papel: pesquisadora doutora membro desde 09/07/2020)
+  - [[NGP - Paradigmas Educacionais e a Formação de Professores (PEFOP)]] na [[NI - Pontifícia Universidade Católica do Paraná (PUC-PR)]] (Papel: egressa e pesquisadora articulada aos projetos da [[NRED - Rede Pesquisa Paradigmas Educacionais e Formação de Professores (PEFOP)]], 2018–2025)
+- **Link do Lattes:** http://lattes.cnpq.br/4199027463528279
+- **Data da coleta do extrato:** 06/12/2026 (atualizado pela autora em 03/12/2026)
+
+## Formação e Linhagem Acadêmica
+- **Pós-doutorado:** Educação — Formação de Professores, Complexidade, Transdisciplinaridade e TDIC ([[NI - Pontifícia Universidade Católica do Paraná (PUC-PR)]], 2018; bolsista CAPES)
+- **Doutorado:** Educação ([[NI - Pontifícia Universidade Católica do Paraná (PUC-PR)]], 2014–2018) | Orientação: [[NPQ - Marilda Aparecida Behrens]] | Tese: *Pensamento Complexo e Transdisciplinar: ecologia dos saberes docentes na prática pedagógica*
+- **Mestrado:** Educação ([[NI - Pontifícia Universidade Católica do Paraná (PUC-PR)]], 2011–2013) | Orientação: [[NPQ - Marilda Aparecida Behrens]] | Dissertação: *Por uma ressignificação da docência universitária: uma reflexão das metodologias e tecnologias inovadoras na prática pedagógica* *(registra também ingresso em 2010 em mestrado na Universidade Lusófona — ULHT, Portugal, sob António Teodoro)*
+- **Especialização:** Educação Pré-Escolar / Educação Infantil ([[NI - Pontifícia Universidade Católica do Paraná (PUC-PR)]], 1987)
+- **Graduação:** Pedagogia ([[NI - Universidade Tuiuti do Paraná (UTP)]], 1985–1987)
+
+## Redes, Cátedras e Atuação Institucional
+- Integrante ativa da [[NRED - Rede Pesquisa Paradigmas Educacionais e Formação de Professores (PEFOP)]] (projetos Brasil–Portugal 2018–2025) e da [[NRED - Rede Internacional de Escolas Criativas (RIEC)]] (participação no *CIEDUS*, *INCREA*, *EDUPALA*, *AFIRSE Portugal*, *EDUCERE* e no projeto *RIEC FURB ECOFOR* a partir de 2026).
+- Revisora de periódicos nacionais e internacionais: *Debates em Educação* (UFAL, desde 2020), *Revista Inter-Ação* (UFG, desde 2021), *Revista Ibero-Americana de Estudos em Educação* (desde 2023), *Revista Intersaberes* (desde 2024) e *MLS Educational Research* (desde 2024).
+
+## Projetos de Pesquisa e Extensão
+- [[NPP - EduTransComplex - formação e prática docente na educação básica (GCET - UNIARP)]] (Coordenação; UNIARP, 2023–atual)
+- Participação estrutural nos projetos em rede Brasil–Portugal coordenados por [[NPQ - Marilda Aparecida Behrens]] na PUC-PR (já mapeados no lote do PEFOP): [[NPP - Pilares epistemológicos na formação pedagógica dos professores - construtos, saberes e práticas a partir do paradigma da complexidade]] (2018–2021) e *Paradigmas, concepções, formação e saberes docentes como subsídios para a prática pedagógica inovadora* (2021–2025).
+
+## Orientações Relevantes para a Genealogia
+- **Doutorados em andamento no [[NI - PPGEB - UNIARP]] (2 orientandas):** Elis Regina Mazzurana (início 2024 — *Formação inicial de professores: uma base epistemológica e metodológica para o curso de Pedagogia da UNIARP*) e [[NPQ - Beatriz Alves de Oliveira]] (início 2026 — *Ecoformação na Educação Infantil: práticas pedagógicas sustentáveis e o desenvolvimento integral da criança*).
+- **Mestrados Profissionais em andamento no [[NI - PPGEB - UNIARP]] (5 orientandos, 2025–2026):** Luan José dos Santos Ferreira (2026 — *formação docente ecotranscomplexa*), Estéfano Marlon Theisen (2026 — *Formação docente ecotranscomplexa: habilidades socioemocionais e inteligência artificial generativa nas práticas pedagógicas*), Eliane Regina Karpowicz Stringhini (2025 — *práticas alfabetizadoras sob a perspectiva da transcomplexidade*), Gisele Marisa Araujo (2025 — neuroeducação) e Eva Katlin Zarur Fragoso (2025 — ateliês itinerantes).
+- **Mestrados Profissionais concluídos no [[NI - PPGEB - UNIARP]] (8 concluídos, 2023–2026):** Marilise Edinéia dos Anjos Berres Kampmann (2023 — *Transdisciplinaridade e ecoformação... ODS*), Angela Maria Crotti da Rosa (2023 — *Mulheres Mil* IFC Videira), Verediane Muller Wolf (2024 — *Formação continuada de professores da Educação Infantil com práticas transdisciplinares e ecoformadoras*), Fernanda Longui Lumikoski (2025 — *Educação humanizada, complexa e transdisciplinar*), Adriana Aparecida Dihl Adacheski (2025 — altas habilidades/superdotação), Carla Teresinha da Silva (2025 — contação de histórias), Cristiane Aparecida Rubini Castilhos (2026) e Mirela Patruni Gauloski Sens (2026). *(Soma ainda 6 especializações na PUC-PR/UP em 2017–2018 e 6 TCCs em 2004–2005.)*
+
+## Obras-Marco e Produções Selecionadas
+- **Livros autorais e organizados:** *Formação pessoal e profissional do professor à luz da psicomotricidade relacional* (com E. Gusi, Appris, 2019); *Transversalidade na Educação* (IESDE, 2020); e *Protagonismo na cocriação de soluções para os desafios educacionais: iniciativas brasileiras e colombianas* (org. com Aline Lima da Rocha Almeida, [[NPQ - Marlene Zwierewicz]] et al., EdUniarp, 2024).
+- **Artigos e capítulos-marco (25 artigos completos, 2019–2026):** *Teoria Fundamentada: metodologia aplicada na pesquisa em educação* (com [[NPQ - Marilda Aparecida Behrens]], *Educação & Realidade*, 2019); *O pensamento complexo de Edgar Morin como aporte epistemológico na formação docente* (com [[NPQ - Líliam Maria Born]] e Behrens, *Educação & Linguagem*, 2020); *Educação Transformadora* (*Revista Portuguesa de Educação*, 2020); *Aproximações de Morin e Freire na busca da educação complexa e dialógica* (com Behrens e Ariana Cosme, *Educação & Linguagem*, 2021); *Revisitando os construtos de Paulo Freire...* (com Behrens e [[NPQ - Patrícia Lupion Torres]], 2021); *Complexity Knowledge and Pedagogical Practices* (com Mônica Luppi, *Educação e Pesquisa* USP, 2022); *Formação docente on-line: mudança paradigmática na docência* (*Revista Diálogo Educacional*, 2023); *Os sete saberes de Edgar Morin como fundamentos epistemológicos na formação docente on-line* (*Revista e-Curriculum* PUC-SP, 2024); *El pensamiento complejo en la formación docente para la educación básica* (*Debates em Educação*, 2024); *Percepciones del profesorado sobre la inteligencia artificial generativa en la educación superior: evidencia de Brasil y Suecia* (com Ramón Garrote Jurado, [[NPQ - Marlene Zwierewicz]] et al., 2025); *Formação continuada de professoras da Educação Infantil: proposta embasada em projetos criativos ecoformadores* (*RIAEE*, 2025); e *Princípios epistemológicos e metodológicos para a formação inicial de professores* (*Revista Pesquisa Qualitativa*, 2026).
+- **Capítulos e prefácios intergrupos:** capítulos em obras de [[NPQ - Ricardo Antunes de Sá]] e [[NPQ - Marilda Aparecida Behrens]] (Appris, 2019), de [[NPQ - Maria Dolores Fortes Alves]], [[NPQ - Izabel Cristina Petraglia]] e [[NPQ - Ettiène Cordeiro Guérios]] (EDUFAL 2021; Pedro & João 2022), coautoria com Guérios e Líliam Born (Pimenta Cultural, 2021) e prefácios das obras de egressos do GEPEPECOE com Ricardo Antunes de Sá (2021, 2022).
+
+## Referências Teóricas Mobilizadas
+- [[NREF - Edgar Morin]] (pensamento complexo, *Os Sete Saberes*, ética, ecologia dos saberes docentes, recursividade)
+- [[NREF - Basarab Nicolescu]] (transdisciplinaridade), [[NREF - Paulo Freire]] (educação transformadora e dialógica) e [[NREF - Gaston Pineau]] (ecoformação)
+- Projetos Criativos Ecoformadores (PCE — [[NPQ - Marlene Zwierewicz]] e [[NPQ - Saturnino de La Torre de La Torre]]), perspectiva **ecotranscomplexa**, Teoria Fundamentada (*Grounded Theory*) e Psicomotricidade Relacional
+
+## Marcadores e Pistas Cartográficas
+- **Eixos temáticos e traduções locais:** Opera como uma das principais **pesquisadoras-ponte do Sul do Brasil**, conectando a matriz curitibana de formação docente universitária (PEFOP/PUC-PR) e a Pedagogia Complexa (GEPEPECOE/UFPR) à pesquisa com intervenção na Educação Básica de Santa Catarina (GCET/UNIARP). A partir de 2023–2026, passou a consolidar o constructo **formação docente ecotranscomplexa**, articulando Educação Infantil, reorganização curricular da Pedagogia, habilidades socioemocionais, Projetos Criativos Ecoformadores e Inteligência Artificial generativa.
+- **Interlocutores frequentes e pontes intergrupos:** [[NPQ - Marilda Aparecida Behrens]], [[NPQ - Patrícia Lupion Torres]], [[NPQ - Daniele Saheb Pedroso]] e [[NPQ - Raquel Pasternak Glitz Kowalski]] (PEFOP/PRAPETEC — PUC-PR); [[NPQ - Ricardo Antunes de Sá]] e [[NPQ - Eliane Cleonice Alves Precoma]] (GEPEPECOE — UFPR, com participação em bancas de doutorado de 6 egressos de Sá entre 2019 e 2025, incluindo [[NPQ - Anderson Francisco Vitorino]] e [[NPQ - Estela Endlich]]); [[NPQ - Marlene Zwierewicz]], [[NPQ - Vera Lúcia Simão]] e [[NPQ - Madalena Pereira da Silva]] (GCET/UNIARP e FURB); [[NPQ - Maria Candida Borges de Moraes]] (banca PUC-PR 2023–2024); [[NPQ - Izabel Cristina Petraglia]] (banca de [[NPQ - Líliam Maria Born]] na PUC-PR 2019–2020 e coletâneas 2021–2022); [[NPQ - Ettiène Cordeiro Guérios]] (TESSITURA/UFPR); [[NPQ - Maria Dolores Fortes Alves]] (PAII/UFAL); e [[NPQ - Maria José de Pinho]] (bancas UFT 2023–2024).
+- **Notas de auditoria e lacunas do extrato:** Currículo completo (41 páginas) e muito atualizado (03/12/2026). Registra duplicidades pontuais em bancas (Verediane Muller Wolf listada três vezes em 2024; Anderson Francisco Vitorino listado duas vezes em 2024), mantém o registro do mestrado iniciado em 2010 na ULHT/Portugal como "em andamento" e traz a sigla `FAPESP` no financiamento de um mestrando da UNIARP/SC em 2026 (provável erro de seleção no Lattes em lugar de `FAPESC`).
